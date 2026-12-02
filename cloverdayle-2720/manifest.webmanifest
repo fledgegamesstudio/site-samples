@@ -1,0 +1,22 @@
+{
+ "name": "Cloverdayle",
+ "short_name": "Cloverdayle",
+ "start_url": "/site-samples/cloverdayle-2720/",
+ "display": "browser",
+ "background_color": "#f6f2ea",
+ "theme_color": "#9c3418",
+ "icons": [
+  {
+   "src": "/site-samples/cloverdayle-2720/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/cloverdayle-2720/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
