@@ -1,0 +1,22 @@
+{
+ "name": "The Captain Midnight Band",
+ "short_name": "The",
+ "start_url": "/site-samples/the-captain-midnight-band-8683/",
+ "display": "browser",
+ "background_color": "#f6f2ea",
+ "theme_color": "#9c3418",
+ "icons": [
+  {
+   "src": "/site-samples/the-captain-midnight-band-8683/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/the-captain-midnight-band-8683/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
