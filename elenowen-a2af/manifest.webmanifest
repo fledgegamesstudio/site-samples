@@ -1,0 +1,22 @@
+{
+ "name": "Elenowen",
+ "short_name": "Elenowen",
+ "start_url": "/site-samples/elenowen-a2af/",
+ "display": "browser",
+ "background_color": "#f7f2f3",
+ "theme_color": "#a3214f",
+ "icons": [
+  {
+   "src": "/site-samples/elenowen-a2af/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/elenowen-a2af/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
