@@ -1,0 +1,25 @@
+# bagel fanclub
+
+> bagel fanclub has a long list of albums on Bandcamp, from "it's nothing new" to "massive satanic rail". The band has two members in two countries.
+
+## Facts
+- Who: bagel fanclub is an electronic and hardcore band.
+- Genre: Electronic, Hardcore, Glitch, Edm
+- Based in: Nashville, TN
+- Next show: None announced right now.
+- Booking: fagelbanclub@gmail.com
+
+## Upcoming shows
+- None announced right now.
+
+## Profiles
+- Bandcamp: https://bagelfanclub.bandcamp.com/
+- Spotify: https://open.spotify.com/artist/4RwVkugRGo5ZeNDaGUOKe5
+- Apple Music: https://music.apple.com/gb/artist/1664547954
+
+## Pages
+- Home: https://www.example.com/
+- Music: https://www.example.com/music/
+- Shows: https://www.example.com/shows/
+- Booking and press kit: https://www.example.com/epk/
+- Links: https://www.example.com/links/
