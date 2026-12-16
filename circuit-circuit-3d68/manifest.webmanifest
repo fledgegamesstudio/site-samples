@@ -1,0 +1,22 @@
+{
+ "name": "Circuit Circuit",
+ "short_name": "Circuit",
+ "start_url": "/site-samples/circuit-circuit-3d68/",
+ "display": "browser",
+ "background_color": "#f3f4f7",
+ "theme_color": "#3a3fb8",
+ "icons": [
+  {
+   "src": "/site-samples/circuit-circuit-3d68/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/circuit-circuit-3d68/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

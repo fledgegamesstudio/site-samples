@@ -1,0 +1,22 @@
+{
+ "name": "The Low Blow",
+ "short_name": "The Low Blow",
+ "start_url": "/site-samples/the-low-blow-610d/",
+ "display": "browser",
+ "background_color": "#f6f2ea",
+ "theme_color": "#9c3418",
+ "icons": [
+  {
+   "src": "/site-samples/the-low-blow-610d/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/the-low-blow-610d/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
