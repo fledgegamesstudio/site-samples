@@ -1,0 +1,16 @@
+# Goodman Coffee Roasters
+
+> Goodman Coffee Roasters is a cafe and roastery on St. Elmo Avenue in Chattanooga, with coffee, loose leaf tea and subscriptions.
+
+- Phone: (423) 206-5748
+- Email: goodmancoffeeroasters@gmail.com
+- Based in: Chattanooga, TN
+- Serves: Chattanooga, TN
+- Hours: Mon to Sat 8 am to 6 pm
+- Website: https://www.example.com/
+- Free quote: https://www.example.com/quote/
+
+## Services
+
+- [Coffee](https://www.example.com/services/coffee/): Coffee is a drink made from the roasted, ground seeds of the coffee plant.
+- [Loose leaf tea](https://www.example.com/services/loose-leaf-tea/): Loose leaf tea is whole or broken tea leaves sold by weight, not sealed in a bag.
