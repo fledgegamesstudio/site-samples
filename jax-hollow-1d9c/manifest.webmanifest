@@ -1,0 +1,22 @@
+{
+ "name": "Jax Hollow",
+ "short_name": "Jax Hollow",
+ "start_url": "/site-samples/jax-hollow-1d9c/",
+ "display": "browser",
+ "background_color": "#f3f4f7",
+ "theme_color": "#3a3fb8",
+ "icons": [
+  {
+   "src": "/site-samples/jax-hollow-1d9c/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/jax-hollow-1d9c/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
