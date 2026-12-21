@@ -1,0 +1,22 @@
+{
+ "name": "Aponte Salon",
+ "short_name": "Aponte Salon",
+ "start_url": "/site-samples/aponte-salon-7bf2/",
+ "display": "browser",
+ "background_color": "#f7f6f8",
+ "theme_color": "#6a2c56",
+ "icons": [
+  {
+   "src": "/site-samples/aponte-salon-7bf2/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/aponte-salon-7bf2/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

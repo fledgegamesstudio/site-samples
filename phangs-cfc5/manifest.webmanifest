@@ -1,0 +1,22 @@
+{
+ "name": "PHANGS",
+ "short_name": "PHANGS",
+ "start_url": "/site-samples/phangs-cfc5/",
+ "display": "browser",
+ "background_color": "#f3f4f7",
+ "theme_color": "#3a3fb8",
+ "icons": [
+  {
+   "src": "/site-samples/phangs-cfc5/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/phangs-cfc5/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

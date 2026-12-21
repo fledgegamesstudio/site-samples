@@ -1,0 +1,18 @@
+# Aponte Salon
+
+> Aponte Salon is a Nashville hair salon on 25th Avenue North offering cuts, coloring, styling and blonding.
+
+- Phone: (832) 392-8585
+- Email: hairbydaniel86@gmail.com
+- Based in: North Nashville, TN
+- Serves: North Nashville, TN
+- Hours: Wed to Fri 11 am to 7 pm; Sat 10 am to 5 pm
+- Website: https://www.example.com/
+- Free quote: https://www.example.com/quote/
+
+## Services
+
+- [Blonding](https://www.example.com/services/blonding/): Lightening hair to blonde, from soft highlights to a full change of shade.
+- [Coloring](https://www.example.com/services/coloring/): Changing or refreshing hair color, from gray coverage to a new shade.
+- [Cuts](https://www.example.com/services/cuts/): Trims and full cuts shaped to the hair and the face.
+- [Styling](https://www.example.com/services/styling/): Blow drying, curling and setting hair for daily wear or an occasion.
