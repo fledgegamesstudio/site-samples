@@ -1,0 +1,22 @@
+{
+ "name": "Kaitlyn Raitz",
+ "short_name": "Kaitlyn",
+ "start_url": "/site-samples/kaitlyn-raitz-2c4a/",
+ "display": "browser",
+ "background_color": "#f7f2f3",
+ "theme_color": "#a3214f",
+ "icons": [
+  {
+   "src": "/site-samples/kaitlyn-raitz-2c4a/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/kaitlyn-raitz-2c4a/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# Weak Coffee
+
+> Weak Coffee is a coffee shop inside Nelson Drum Shop on Riverside Drive in East Nashville, run by Nate and Steph Reiman.
+
+- Phone: (615) 461-0640
+- Email: weakcoffeeco@gmail.com
+- Based in: Nashville, TN
+- Serves: Nashville, TN
+- Hours: Tue to Sat 8 am to 2 pm
+- Website: https://www.example.com/
+- Free quote: https://www.example.com/quote/
+
+## Services
+
+- [Lattes](https://www.example.com/services/lattes/): Espresso with steamed milk and a thin layer of foam on top.
+- [Espresso](https://www.example.com/services/espresso/): A small, strong coffee made by pressing hot water through fine grounds.

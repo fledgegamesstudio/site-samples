@@ -1,0 +1,22 @@
+{
+ "name": "In Parallel",
+ "short_name": "In Parallel",
+ "start_url": "/site-samples/in-parallel-466f/",
+ "display": "browser",
+ "background_color": "#f3f4f7",
+ "theme_color": "#3a3fb8",
+ "icons": [
+  {
+   "src": "/site-samples/in-parallel-466f/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/in-parallel-466f/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
