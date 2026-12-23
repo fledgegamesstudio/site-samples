@@ -1,0 +1,22 @@
+{
+ "name": "Sunshine Flowers",
+ "short_name": "Sunshine",
+ "start_url": "/site-samples/sunshine-flowers-56bc/",
+ "display": "browser",
+ "background_color": "#f5f5f7",
+ "theme_color": "#3a4a7a",
+ "icons": [
+  {
+   "src": "/site-samples/sunshine-flowers-56bc/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/sunshine-flowers-56bc/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

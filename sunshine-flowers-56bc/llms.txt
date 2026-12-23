@@ -1,0 +1,16 @@
+# Sunshine Flowers
+
+> Sunshine Flowers is a florist on East Main Street in Lebanon, TN, with fresh flowers, arrangements and gifts.
+
+- Phone: (615) 444-4038
+- Email: sunshineflowers1@bellsouth.net
+- Based in: Lebanon, TN
+- Serves: Lebanon, TN
+- Hours: Mon to Fri 9 am to 5 pm; Sat 9 am to 12 pm
+- Website: https://www.example.com/
+- Free quote: https://www.example.com/quote/
+
+## Services
+
+- [Fresh flowers](https://www.example.com/services/fresh-flowers/): Cut blooms for special occasions and everyday rooms.
+- [Gifts](https://www.example.com/services/gifts/): Presents to give on their own or along with flowers.
