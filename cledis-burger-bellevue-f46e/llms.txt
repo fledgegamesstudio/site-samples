@@ -1,0 +1,17 @@
+# Cledis Burger
+
+> Cledis Burger in Bellevue: smash burgers, wings, local and regional beers and ciders, and a beer garden with fire pits.
+
+- Phone: (615) 750-2465
+- Email: info@cledis.com
+- Based in: Nashville, TN
+- Serves: Nashville, TN
+- Hours: Sun to Thu 11 am to 9 pm; Fri, Sat 11 am to 10 pm
+- Website: https://www.example.com/
+- Free quote: https://www.example.com/quote/
+
+## Services
+
+- [Oklahoma Smash](https://www.example.com/services/oklahoma-smash/): A smashed patty with onions cooked into the meat.
+- [Burgers](https://www.example.com/services/burgers/): Ground beef patties on a bun with cheese, toppings and sauce.
+- [Wings](https://www.example.com/services/wings/): Chicken wings cooked until crisp, with seasoning or sauce.

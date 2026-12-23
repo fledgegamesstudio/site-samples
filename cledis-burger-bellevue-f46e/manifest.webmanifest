@@ -1,0 +1,22 @@
+{
+ "name": "Cledis Burger",
+ "short_name": "Cledis",
+ "start_url": "/site-samples/cledis-burger-bellevue-f46e/",
+ "display": "browser",
+ "background_color": "#f6f6f3",
+ "theme_color": "#a4161a",
+ "icons": [
+  {
+   "src": "/site-samples/cledis-burger-bellevue-f46e/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/cledis-burger-bellevue-f46e/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# Lavishlylaidhair
+
+> Lavishlylaidhair is a hair salon at 3755 Dickerson Pike, Unit 5, in Nashville, TN. Open seven days a week.
+
+- Phone: (615) 775-0214
+- Email: arianaalexander50@icloud.com
+- Based in: Nashville, TN
+- Serves: Nashville, TN
+- Hours: Sun to Thu 10 am to 7 pm; Fri 9 am to 5 pm; Sat 10 am to 5 pm
+- Website: https://www.example.com/
+- Free quote: https://www.example.com/quote/
+
+## Services
+
+- [Hairdressing](https://www.example.com/services/hairdressing/): Work on the shape and finish of the hair.
+- [Hair salon](https://www.example.com/services/hair-salon/): A place to sit down and have your hair looked after.
