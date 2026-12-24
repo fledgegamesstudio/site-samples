@@ -1,0 +1,18 @@
+# Midtown Cafe
+
+> Midtown Cafe serves breakfast, lunch, dinner and brunch just off West End, between Vanderbilt and Downtown.
+
+- Phone: (615) 320-7176
+- Email: manager@midtowncafe.com
+- Based in: South, TN
+- Serves: South, TN
+- Website: https://www.example.com/
+- Free quote: https://www.example.com/quote/
+
+## Services
+
+- [Huevos Tostada](https://www.example.com/services/huevos-tostada/): Eggs on a crisp corn tortilla.
+- [Breakfast](https://www.example.com/services/breakfast/): Eggs, breads, potatoes and breakfast meats.
+- [Brunch](https://www.example.com/services/brunch/): Sweet and savory plates between breakfast and lunch.
+- [Lunch](https://www.example.com/services/lunch/): Salads, soups, sandwiches and lighter plates.
+- [Dinner](https://www.example.com/services/dinner/): Evening entrees of meat or fish with sides.

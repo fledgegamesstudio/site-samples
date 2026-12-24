@@ -1,0 +1,16 @@
+# Pickers Paradise Too
+
+> Pickers Paradise Too is a thrift store in Scottsboro, Alabama, with antiques, furniture, décor and collectibles.
+
+- Phone: (256) 717-4950
+- Email: Connie5978@yahoo.com
+- Based in: Scottsboro, AL
+- Serves: Scottsboro, AL
+- Hours: Mon to Sat 9 am to 5 pm; Sun 1 pm to 5 pm
+- Website: https://www.example.com/
+- Free quote: https://www.example.com/quote/
+
+## Services
+
+- [Antiques](https://www.example.com/services/antiques/): Older furniture, dishes and household pieces with some age and wear.
+- [Décor](https://www.example.com/services/d-cor/): Pieces that finish a room, from candles and vases to things for the wall.

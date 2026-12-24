@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc></url>
+  <url><loc>https://www.example.com/services/huevos-tostada/</loc></url>
+  <url><loc>https://www.example.com/services/breakfast/</loc></url>
+  <url><loc>https://www.example.com/services/brunch/</loc></url>
+  <url><loc>https://www.example.com/services/lunch/</loc></url>
+  <url><loc>https://www.example.com/services/dinner/</loc></url>
+  <url><loc>https://www.example.com/service-area/</loc></url>
+  <url><loc>https://www.example.com/about/</loc></url>
+  <url><loc>https://www.example.com/quote/</loc></url>
+</urlset>
