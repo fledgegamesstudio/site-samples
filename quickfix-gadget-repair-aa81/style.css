@@ -177,3 +177,12 @@ h1,h2,h3,p,li,dd,dt,td,th,a,address{overflow-wrap:break-word}
 
 /* palette */
 :root{--accent:#8cc63f;--accent-ink:#1b2126}
+
+/* Laptop screens are wide and short: the Call button stood below the first screen (2026-12-25). bin/first_screen.py
+   puts this same block on live pages. */
+@media (min-width:48rem) and (max-height:50rem){
+  body .hero{padding:clamp(1.5rem,5svh,2.5rem) 0 clamp(2rem,6svh,3rem)}
+  body .hero .hero-text h1{font-size:clamp(2.5rem,min(10.4svh,6vw),5rem);max-width:18ch}
+  body .hero .lede{margin-block:1rem 1.25rem;max-width:44ch}
+}
+/* end laptop screens */
