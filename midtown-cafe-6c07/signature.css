@@ -30,7 +30,7 @@
 .s-hero-svcs a{display:inline-flex;align-items:center;gap:.55rem;min-height:2.75rem;color:var(--ink);font-weight:600;text-decoration:none}
 .s-hero-svcs a:hover span{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:.18em}
 @media (max-width:47.99rem){
-.has-owner-box .s-hero-media{aspect-ratio:auto;height:10rem}
+.has-owner-box .s-hero-media{aspect-ratio:auto;height:10rem;height:clamp(10rem,100svh - 39rem,14rem)}
 .has-owner-box .s-hero-card{padding-top:.75rem}
 .has-owner-box .s-hero-card h1{font-size:clamp(2rem,1.5rem + 2.5vw,2.5rem);max-width:none}
 .has-owner-box .s-hero .actions{margin-top:1rem}

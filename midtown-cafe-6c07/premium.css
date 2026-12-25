@@ -200,7 +200,7 @@ a.p-chip:hover{border-color:var(--ink)}
 .p-answer p{margin:0}
 .p-hero-img{object-position:50% 50%}
 .p-qf:has(input[name=service][value="huevos-tostada"]:checked) .p-qs[data-service="huevos-tostada"]{display:grid}
+.p-qf:has(input[name=service][value="dinner"]:checked) .p-qs[data-service="dinner"]{display:grid}
 .p-qf:has(input[name=service][value="breakfast"]:checked) .p-qs[data-service="breakfast"]{display:grid}
 .p-qf:has(input[name=service][value="brunch"]:checked) .p-qs[data-service="brunch"]{display:grid}
 .p-qf:has(input[name=service][value="lunch"]:checked) .p-qs[data-service="lunch"]{display:grid}
-.p-qf:has(input[name=service][value="dinner"]:checked) .p-qs[data-service="dinner"]{display:grid}

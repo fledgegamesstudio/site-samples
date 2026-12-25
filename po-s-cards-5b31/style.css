@@ -142,6 +142,18 @@ h1,h2,h3,p,li,dd,dt,td,th,a,address{overflow-wrap:break-word}
 @media (min-width:760px){.phone-bar{display:none}}
 .hero .ph,.foot .ph{color:var(--hero-muted);border-color:currentColor}
 .foot .ph{color:var(--bg)}
+/* Phone (push run 2026-12-22): the box took 220 px of an 844 px screen in four rows (words, button, three links, one
+   link). Now the button sits with Call and Text, and the two sign-up links share the next row. Same words and links. */
+@media (max-width:40rem){
+  .owner-box-in{gap:.15rem .9rem}
+  .owner-box p{flex:1 1 100%;max-width:none}
+  .owner-links{display:contents}
+  .owner-links a{font-size:.875rem}
+  .owner-yes{order:1}
+  .owner-links .owner-call,.owner-links .owner-text{order:2}
+  .owner-links a:not(.owner-call):not(.owner-text){order:3}
+  .owner-links a:not(.owner-call):not(.owner-text):first-child{margin-left:0}
+}
 
 /* food: cafes, restaurants, bakeries, bars. Plate white, tomato red, a soft serif with some appetite in it.
    Not cream: cream ground + serif + rust was the generated look judges failed (2026-11-26). */
@@ -158,6 +170,3 @@ h1,h2,h3,p,li,dd,dt,td,th,a,address{overflow-wrap:break-word}
 .look-food .items h3::after{content:"";flex:1;border-bottom:2px dotted var(--line);transform:translateY(-.25em)}
 .look-food .offer h2{text-align:left}
 .look-food .about h2{font-size:clamp(1.8rem,1.3rem + 2vw,2.75rem)}
-
-/* palette */
-:root{--accent:#8a5a12;--accent-ink:#fffaf0}

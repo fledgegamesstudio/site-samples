@@ -100,8 +100,19 @@ span.ph{display:inline-block;padding:.15rem .6rem}
 .hours th,.hours td{text-align:left;padding:.6rem 0;border-bottom:1px solid var(--line);vertical-align:top}
 .hours th{font-weight:600;padding-right:1.5rem;white-space:nowrap}
 .hours td{color:var(--ink)}
+/* A day range ("Wednesday to Saturday") kept on one line pushed the hours table 16 px past a 300 px screen (large
+   text) and held a ready intro on 2026-12-11; on a phone the day names may wrap. */
+@media (max-width:420px){.hours th{white-space:normal}}
 .where address{font-style:normal;font-size:1.125rem;line-height:1.5;margin-bottom:1rem}
 .where p a{font-weight:600}
+/* Large text (130%, harvested from pierridotite/mobile-agent-testers personas, MIT): a long email or address wraps
+   instead of pushing the page wider than a phone (9 of 117 samples did on 2026-12-11). */
+a[href^="mailto:"],address,.foot p{overflow-wrap:anywhere}
+/* Grid children may shrink below their longest word, and any long word wraps (2026-12-11, measured on 105 published
+   samples: at 300 px, 10 overflowed through .hours, .where, .hero-text and .glance; with these two rules none did,
+   and at 195 px, 200% text, 103 fell to 67; the rest are the hours tables). */
+.hero-in>*,.about-in>*,.visit-in>*,.contact-in>*,.foot-in>*,.items>*,.glance dl>*{min-width:0}
+h1,h2,h3,p,li,dd,dt,td,th,a,address{overflow-wrap:break-word}
 
 .contact{background:var(--surface)}
 .contact-in{display:grid;gap:2rem}
@@ -131,6 +142,18 @@ span.ph{display:inline-block;padding:.15rem .6rem}
 @media (min-width:760px){.phone-bar{display:none}}
 .hero .ph,.foot .ph{color:var(--hero-muted);border-color:currentColor}
 .foot .ph{color:var(--bg)}
+/* Phone (push run 2026-12-22): the box took 220 px of an 844 px screen in four rows (words, button, three links, one
+   link). Now the button sits with Call and Text, and the two sign-up links share the next row. Same words and links. */
+@media (max-width:40rem){
+  .owner-box-in{gap:.15rem .9rem}
+  .owner-box p{flex:1 1 100%;max-width:none}
+  .owner-links{display:contents}
+  .owner-links a{font-size:.875rem}
+  .owner-yes{order:1}
+  .owner-links .owner-call,.owner-links .owner-text{order:2}
+  .owner-links a:not(.owner-call):not(.owner-text){order:3}
+  .owner-links a:not(.owner-call):not(.owner-text):first-child{margin-left:0}
+}
 
 /* trades: contractors, landscapers, roofers, auto. Slate and high-vis yellow, a condensed workhorse face, square corners. */
 @font-face{font-family:"Display";src:url(fonts/barlow-condensed-600.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -151,3 +174,6 @@ span.ph{display:inline-block;padding:.15rem .6rem}
 .look-trades :focus-visible{outline-color:var(--ink)}
 .look-trades .hero :focus-visible{outline-color:var(--accent)}
 .look-trades .form input:focus,.look-trades .form textarea:focus{outline-color:var(--ink)}
+
+/* palette */
+:root{--accent:#ff7a1a;--accent-ink:#1b2126}

@@ -1,0 +1,22 @@
+{
+ "name": "Wally’s Junk",
+ "short_name": "Wally’s Junk",
+ "start_url": "/site-samples/wally-s-junk-4184/",
+ "display": "browser",
+ "background_color": "#f5f5f7",
+ "theme_color": "#3a4a7a",
+ "icons": [
+  {
+   "src": "/site-samples/wally-s-junk-4184/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/site-samples/wally-s-junk-4184/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

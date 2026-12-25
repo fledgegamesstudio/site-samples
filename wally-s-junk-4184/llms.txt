@@ -1,0 +1,17 @@
+# Wally’s Junk
+
+> Wally’s Junk is a secondhand shop in Tuscumbia selling vintage, antique and used goods on Highway 72.
+
+- Phone: (256) 702-8030
+- Email: wallysjunk@yahoo.com
+- Based in: Tuscumbia, AL
+- Serves: Tuscumbia, AL
+- Hours: Fri, Sat 8 am to 5 pm
+- Website: https://www.example.com/
+- Free quote: https://www.example.com/quote/
+
+## Services
+
+- [Antiques](https://www.example.com/services/antiques/): Older furniture, china and other pieces with some age to them.
+- [Books](https://www.example.com/services/books/): Used books, from paperback stories to older hardbacks.
+- [Clothing](https://www.example.com/services/clothing/): Secondhand clothes for everyday wear, with the odd older find.

@@ -1,0 +1,18 @@
+# Dozen Bakery
+
+> Dozen Bakery on Grandview Avenue in Nashville: bread, pastries, a savory menu, coffee and sourdough classes.
+
+- Phone: (615) 712-8150
+- Email: info@dozen-nashville.com
+- Based in: Nashville, TN
+- Serves: Nashville, TN
+- Hours: Mon to Fri 7 am to 6 pm; Sat, Sun 7 am to 3 pm
+- Website: https://www.example.com/
+- Free quote: https://www.example.com/quote/
+
+## Services
+
+- [Bread](https://www.example.com/services/bread/): Loaves with a browned crust and an open crumb.
+- [Pastries](https://www.example.com/services/pastries/): Sweet and buttery baking, from flaky layers to filled rolls.
+- [Savory menu](https://www.example.com/services/savory-menu/): Breakfast and lunch food that leans salty more than sweet.
+- [Coffee](https://www.example.com/services/coffee/): Hot coffee drinks, black or with steamed milk.
