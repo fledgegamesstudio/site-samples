@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://fledgegamesstudio.github.io/site-samples/pins/</loc></url>
   <url><loc>https://fledgegamesstudio.github.io/site-samples/pins/pages/pin-01.html</loc></url>
   <url><loc>https://fledgegamesstudio.github.io/site-samples/pins/pages/pin-02.html</loc></url>
   <url><loc>https://fledgegamesstudio.github.io/site-samples/pins/pages/pin-03.html</loc></url>
@@ -53,4 +54,5 @@
   <url><loc>https://fledgegamesstudio.github.io/site-samples/pins/pages/pin-51.html</loc></url>
   <url><loc>https://fledgegamesstudio.github.io/site-samples/pins/pages/pin-52.html</loc></url>
   <url><loc>https://fledgegamesstudio.github.io/site-samples/pins/pages/estimated-tax.html</loc></url>
+  <url><loc>https://fledgegamesstudio.github.io/site-samples/pins/pages/1099-2026.html</loc></url>
 </urlset>
