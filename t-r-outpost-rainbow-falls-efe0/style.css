@@ -179,3 +179,9 @@ h1,h2,h3,p,li,dd,dt,td,th,a,address{overflow-wrap:break-word}
 .look-food .items h3::after{content:"";flex:1;border-bottom:2px dotted var(--line);transform:translateY(-.25em)}
 .look-food .offer h2{text-align:left}
 .look-food .about h2{font-size:clamp(1.8rem,1.3rem + 2vw,2.75rem)}
+
+/* street map */
+.street-map{margin:1.25rem 0 0}
+.street-map img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.street-map figcaption{margin-top:.5rem;font-size:.875rem;color:var(--muted)}
+/* end street map */

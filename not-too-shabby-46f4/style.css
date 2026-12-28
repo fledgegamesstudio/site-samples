@@ -176,3 +176,9 @@ h1,h2,h3,p,li,dd,dt,td,th,a,address{overflow-wrap:break-word}
 .look-retail .items{gap:1rem}
 .look-retail .items li{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
 .look-retail .hero :focus-visible{outline-color:#f8fbf7}
+
+/* street map */
+.street-map{margin:1.25rem 0 0}
+.street-map img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.street-map figcaption{margin-top:.5rem;font-size:.875rem;color:var(--muted)}
+/* end street map */

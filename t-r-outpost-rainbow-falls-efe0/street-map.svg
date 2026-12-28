@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+<path fill="#e8e5e3" d="M0 0H640V420H0z"/>
+<path fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M600.5 62.7L599.9 36.4L630.4 20.9L640.9 8.1L660 -5.1M630.4 20.9L633.2 33.5L639 42.3"/>
+<path fill="none" stroke="#ffffff" stroke-width="13.6" stroke-linecap="round" stroke-linejoin="round" d="M-20 384.3L-16.8 383.9L-3.1 397.5L3.5 401.1L13.9 401L27.1 398.5L45 401.3L68.7 409.4L86.7 411.5L102.8 409.9L117.8 407L139.1 396.3L160.8 382.5L171.3 370.8L180.6 352.7L190 334.6L215 307.8L230.9 288.3L246.8 268L274.2 256.1L292.1 253.5L303.6 248.2L360.8 227.7L367.7 224.9L371.2 222M660 30.7L639 42.3L627.3 49.3L600.5 62.7L597.4 64.2L556.9 74.4L493.1 103.4L455.2 132.4L423.7 162.8L405.3 185.6L392.2 206.1L379.9 218.4L371.2 222L363.6 217.8L356.1 210.4L345.1 184.2L318.1 121.7L308.3 101L294.5 70.7L284.1 47.3L257.6 8L229.5 -20"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#4b3f39" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" text-anchor="middle">
+<text transform="translate(428.3 160.6) rotate(-41.5)" dy="6.5">Fox Hollow Loop</text>
+</g><path fill="#b3261e" stroke="#ffffff" stroke-width="3" d="M320 210c-5-13-18-20-18-34a18 18 0 1 1 36 0c0 14-13 21-18 34z"/><circle cx="320" cy="176" r="6.5" fill="#ffffff"/></svg>
