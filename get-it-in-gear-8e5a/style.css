@@ -174,3 +174,9 @@ h1,h2,h3,p,li,dd,dt,td,th,a,address{overflow-wrap:break-word}
   body .hero .lede{margin-block:1rem 1.25rem;max-width:44ch}
 }
 /* end laptop screens */
+
+/* street map */
+.street-map{margin:1.25rem 0 0}
+.street-map img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.street-map figcaption{margin-top:.5rem;font-size:.875rem;color:var(--muted)}
+/* end street map */

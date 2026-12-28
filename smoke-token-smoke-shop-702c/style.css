@@ -105,6 +105,7 @@ span.ph{display:inline-block;padding:.15rem .6rem}
 @media (max-width:420px){.hours th{white-space:normal}}
 .where address{font-style:normal;font-size:1.125rem;line-height:1.5;margin-bottom:1rem}
 .where p a{font-weight:600}
+.where .directions a{display:inline-block;padding:.35rem 0}
 /* Large text (130%, harvested from pierridotite/mobile-agent-testers personas, MIT): a long email or address wraps
    instead of pushing the page wider than a phone (9 of 117 samples did on 2026-12-11). */
 a[href^="mailto:"],address,.foot p{overflow-wrap:anywhere}
@@ -154,6 +155,14 @@ h1,h2,h3,p,li,dd,dt,td,th,a,address{overflow-wrap:break-word}
   .owner-links a:not(.owner-call):not(.owner-text){order:3}
   .owner-links a:not(.owner-call):not(.owner-text):first-child{margin-left:0}
 }
+/* Laptop screens are wide and short: the Call button stood below the first screen (2026-12-25). bin/first_screen.py
+   puts this same block on live pages. */
+@media (min-width:48rem) and (max-height:50rem){
+  body .hero{padding:clamp(1.5rem,5svh,2.5rem) 0 clamp(2rem,6svh,3rem)}
+  body .hero .hero-text h1{font-size:clamp(2.5rem,min(10.4svh,6vw),5rem);max-width:18ch}
+  body .hero .lede{margin-block:1rem 1.25rem;max-width:44ch}
+}
+/* end laptop screens */
 
 /* retail: shops and galleries. Warm white, deep bottle green and a clay accent, a grotesque with character. */
 @font-face{font-family:"Display";src:url(fonts/bricolage-700.woff2) format("woff2");font-weight:700;font-display:swap}
@@ -170,12 +179,3 @@ h1,h2,h3,p,li,dd,dt,td,th,a,address{overflow-wrap:break-word}
 
 /* palette */
 :root{--accent:#3a4a8f;--hero-bg:#3a4a8f;--hero-ink:#f7f8ff;--hero-muted:#d6dcf5;--accent-ink:#f7f8ff}
-
-/* Laptop screens are wide and short: the Call button stood below the first screen (2026-12-25). bin/first_screen.py
-   puts this same block on live pages. */
-@media (min-width:48rem) and (max-height:50rem){
-  body .hero{padding:clamp(1.5rem,5svh,2.5rem) 0 clamp(2rem,6svh,3rem)}
-  body .hero .hero-text h1{font-size:clamp(2.5rem,min(10.4svh,6vw),5rem);max-width:18ch}
-  body .hero .lede{margin-block:1rem 1.25rem;max-width:44ch}
-}
-/* end laptop screens */
